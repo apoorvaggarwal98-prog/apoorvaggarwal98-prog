@@ -16,10 +16,6 @@ Previously, I spent ~2.5 years at **Atlassian** working on search infrastructure
 - 🤖 AI product strategy for travel — voice search, MCP-based agentic workflows, the "no-interface" OTA
 - ✍️ Writing about sachet pricing, platform economics, and how AI reshapes distribution
 
-### Writing & Ideas
-
-- [Sachet Pricing: Tracing the Origins of India's Most Underrated Business Model](#) *(update with actual link)*
-- [AI/MCP Disruption in Indian OTAs: A Strategic Analysis](#) *(update with actual link)*
 
 ### Tech I work with
 
